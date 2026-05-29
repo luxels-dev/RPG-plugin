@@ -1,0 +1,10 @@
+name: RpgServer
+version: '${version}'
+
+main: com.helydra.rpgServer.RpgServer
+api-version: '26.1.2'
+load: STARTUP
+
+bootstrapper: com.helydra.rpgServer.worldgen.DatapackBootstrap
+
+authors: [ Luxels ]
